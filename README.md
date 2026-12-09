@@ -12,21 +12,21 @@ macOS 15 or later, Apple silicon or Intel.
 
 Open the download, drag **Cameo** into **Applications**, and launch it. Pick a window and a scene, then click **Start Recording**. Allow screen, camera, or microphone access when macOS asks. After you stop, choose **Play** or **Show in Finder** to open your MP4. If you close the setup window, reopen Cameo from the menu bar.
 
-[Release notes and checksums](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
+[Release notes](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
 
 ## Recorded examples using Cameo
 
-**Studio** · Tilted screen, blurred backdrop, and a facecam cutout.
+**Studio**  [Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
 
 [![The Studio thumbnail workflow in a tilted window with a background-free facecam.](docs/media/studio.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/studio.mp4)
 
-[Watch the full Studio walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
 
-**Quick Add Calendar** · Warm dune backdrop and browser capture.
+
+**Quick Add Calendar** 
 
 [![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4)
 
-**The Yale Table** · Purple sunset backdrop and display capture.
+**The Yale Table** 
 
 [![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4)
 
@@ -36,7 +36,7 @@ Open the download, drag **Cameo** into **Applications**, and launch it. Pick a w
 - **Backgrounds.** Choose a wallpaper or color, blur the screen, or use your own image.
 - **Facecam.** Use a background-free cutout or a glass tile you can move and resize.
 
-## Build from source
+## Build from source (for you devs)
 
 You’ll need **macOS 15 or later** and Apple’s **Swift 6 or later** toolchain. Install Xcode 16 or later or its Command Line Tools, then check with `swift --version`.
 
