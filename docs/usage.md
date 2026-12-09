@@ -171,17 +171,3 @@ Sources/DemoRecKit/             shared recording + compositing code
 The recorders emit `CMSampleBuffer`s and the compositor takes `CIImage`s, so a live
 compositing menu-bar app (phase 2) can feed the same `PersonMasker` + `Compositor` per
 frame into a single writer instead of two files.
-
-## Demo media
-
-The video and scene stills were rendered by Cameo using the public [FiberMap demo screen](https://github.com/rhussar/fibermap#readme), a synthetic pointer track, and a still of a fictional presenter. The clip is silent. The setup screenshot uses Cameo’s setup window with sample frames.
-
-![The Studio scene with a tilted screen and a background-free presenter.](media/cameo-studio.webp)
-
-*The Studio scene uses a tilted screen and a presenter cutout.*
-
-### Presenter image prompt
-
-The presenter image was made with the built-in ImageGen tool.
-
-> Use case: photorealistic-natural. Create a fictional adult presenter as sample webcam footage for a macOS screen-recording demo. An approachable woman software developer in her early thirties, dark shoulder-length curly hair, wearing a deep navy crewneck, looks directly at the camera with a relaxed slight smile. Chest-up eye-level centered webcam framing with comfortable headroom, both shoulders fully inside the frame. Soft natural window light, simple warm-gray home-office wall with a small softly blurred plant far in the background. Natural skin texture, restrained color, ordinary webcam perspective. Square composition suitable for a portrait crop. No text, brand marks, desk objects in the foreground, overlays, or watermarks.

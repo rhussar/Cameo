@@ -1,22 +1,31 @@
 # Cameo
 
-**Record product demos on your Mac, with your camera in the frame.**
+**Record your screen and facecam on your Mac, with beautiful backgrounds.**
 
-Cameo combines a screen recording, camera, and microphone into an MP4. Pick a layout, place yourself in the shot, and zoom or highlight details while you record. Recording and rendering run locally.
+Capture any window or display. Pick a scene, place your camera, and use zoom, cursor trails, or highlights to guide people through what’s on screen. Cameo records and exports to MP4 locally.
 
-![Cameo export showing a product demo with a framed presenter and an on-screen highlight.](docs/media/cameo-preview.webp)
+![Cameo’s setup window with a recording preview, facecam, scene controls, and the Start Recording button.](docs/media/cameo-setup.webp)
 
-[Watch the 7-second demo](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/cameo-demo.mp4) · [Build and record](#build-and-record)
+## Recorded in Cameo
 
-*Exported by Cameo using the FiberMap sample screen and a fictional presenter.*
+Short, silent clips from my recordings. Select any clip to open the MP4.
 
-## Set up the shot
+**Studio** · Tilted screen, blurred backdrop, and a facecam cutout.
 
-![Cameo setup window with a selected source, camera preview, scene controls, and Start Recording.](docs/media/cameo-setup.webp)
+[![The Studio thumbnail workflow in a tilted window with a background-free facecam.](docs/media/studio.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/studio.mp4)
 
-- **Choose what to capture.** Record a window or display, crop it, and pick a landscape, square, or portrait frame.
-- **Place your camera.** Drag a background-free cutout or a glass camera tile into position. Scene presets set the screen framing and backdrop together.
-- **Point out details.** Zoom toward the pointer, draw a fading trail, or highlight a control with a shortcut.
+[Watch the full Studio walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
+
+| Quick Add Calendar | The Yale Table |
+| :--- | :--- |
+| [![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4) | [![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4) |
+| Warm dune backdrop · Browser capture | Purple sunset backdrop · Display capture |
+
+## Make it yours
+
+- **Frame the screen.** Go full-screen, use a floating card, or tilt it. Export in landscape, square, or portrait.
+- **Style the background.** Pick a wallpaper, choose a color, blur the screen, or use your own image.
+- **Place your facecam.** Use a background-free cutout or a glass tile you can move and resize.
 
 ## Build and record
 
@@ -29,6 +38,6 @@ cd Cameo
 open "$HOME/Applications/Cameo.app"
 ```
 
-Choose a source and scene, then click **Start Recording**. Stop from the floating control and use **Play** or **Show in Finder** to open the export. macOS asks for screen recording, camera, and microphone access as needed.
+Choose your source and scene, then click **Start Recording**. Stop from the floating control and use **Play** or **Show in Finder** to open your export.
 
-[See the full usage reference](docs/usage.md) for scene controls, shortcuts, and the `demorec` CLI.
+[See the usage guide](docs/usage.md) for shortcuts, recording options, and the `demorec` CLI.
