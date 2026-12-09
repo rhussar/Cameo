@@ -14,9 +14,7 @@ Open the download, drag **Cameo** into **Applications**, and launch it. Pick a w
 
 [Release notes and checksums](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
 
-## Recorded in Cameo
-
-Short, silent clips from my recordings. Select any clip to open the MP4.
+## Recorded examples using Cameo
 
 **Studio** · Tilted screen, blurred backdrop, and a facecam cutout.
 
@@ -32,11 +30,11 @@ Short, silent clips from my recordings. Select any clip to open the MP4.
 
 [![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4)
 
-## Make it yours
+## Features
 
-- **Frame the screen.** Go full-screen, use a floating card, or tilt it. Export in landscape, square, or portrait.
-- **Style the background.** Pick a wallpaper, choose a color, blur the screen, or use your own image.
-- **Place your facecam.** Use a background-free cutout or a glass tile you can move and resize.
+- **Screen layouts.** Record full-screen, in a floating card, or with a tilt. Export in landscape, square, or portrait.
+- **Backgrounds.** Choose a wallpaper or color, blur the screen, or use your own image.
+- **Facecam.** Use a background-free cutout or a glass tile you can move and resize.
 
 ## Build from source
 
@@ -53,17 +51,14 @@ open "$HOME/Applications/Cameo.app"
 
 The script installs Cameo in your user Applications folder and replaces any existing Cameo or DemoRec app there.
 
-## Use a coding agent
-
-<details>
-<summary><strong>Show the setup prompt</strong></summary>
+## Copy a prompt for your coding agent
 
 ```text
-Help me install Cameo from https://github.com/rhussar/Cameo on this Mac.
-Check for macOS 15+ and start with the latest Cameo.dmg from GitHub Releases.
-Ask before replacing any existing Cameo app. Let me handle macOS permission prompts.
-Show me how to record one window with a background and find the exported MP4.
-Use the source build instructions if I ask to work on the code.
+Help me install Cameo from https://github.com/rhussar/Cameo
+on this Mac. Check for macOS 15+ and start with the latest
+Cameo.dmg from GitHub Releases. Ask before replacing any
+existing Cameo app. Let me handle macOS permission prompts.
+Show me how to record one window with a background and find
+the exported MP4. Use the source build instructions if I ask
+to work on the code.
 ```
-
-</details>
