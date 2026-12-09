@@ -32,9 +32,30 @@ Open the download, drag **Cameo** into **Applications**, and launch it. Pick a w
 
 ## Features
 
-- **Screen layouts.** Record full-screen, in a floating card, or with a tilt. Export in landscape, square, or portrait.
-- **Backgrounds.** Choose a wallpaper or color, blur the screen, or use your own image.
-- **Facecam.** Use a background-free cutout or a glass tile you can move and resize.
+- **Capture what matters.** Record a window, a whole display, or a cropped area. Pick your camera and mic independently.
+- **Set the scene.** Preview a flat screen, floating card, or tilted layout over a wallpaper, solid color, blurred screen, or your own image.
+- **Place your facecam.** Move and resize a background-free cutout or a glass camera tile.
+- **Guide viewers as you record.** Zoom toward the pointer with <kbd>⌃⌥Z</kbd>, hold <kbd>⌃⌥D</kbd> to draw a fading trail, or press <kbd>⌃⌥H</kbd> to highlight a control.
+- **Save a ready-to-share MP4.** Choose landscape, square, or portrait before recording. Cameo saves the video on your Mac when you stop.
+
+### Cameo vs. other Mac screen recorders
+
+| Feature | Cameo | Screen Studio | macOS Screenshot |
+| :--- | :---: | :---: | :---: |
+| Record all or part of the screen | ✓ | ✓ | ✓ |
+| Record microphone audio | ✓ | ✓ | ✓ |
+| Put a facecam over the screen | ✓ | ✓ | × |
+| Remove the facecam background | ✓ | ✓ | × |
+| Add a backdrop behind the screen | ✓ | ✓ | × |
+| Zoom into the recording | ✓ | ✓ | × |
+| Draw a fading cursor trail live | ✓ | × | × |
+| Pick square or portrait presets | ✓ | ✓ | × |
+| Export MP4 | ✓ | ✓ | × |
+| Edit clips on a multi-clip timeline | × | ✓ | × |
+
+✓ Built in · × Outside the app’s documented workflow. macOS Screenshot saves recordings as MOV.
+
+[Cameo usage guide](docs/usage.md) · [Screen Studio guide](https://screen.studio/guide/new-recording) · [Screen Studio 4 features](https://screen.studio/4) · [Apple’s Screenshot guide](https://support.apple.com/en-us/102618)
 
 ## Build from source (for you devs)
 
@@ -49,7 +70,7 @@ cd Cameo
 open "$HOME/Applications/Cameo.app"
 ```
 
-The script installs Cameo in your user Applications folder and replaces any existing Cameo or DemoRec app there.
+The script installs or updates Cameo in your user Applications folder.
 
 ## Copy a prompt for your coding agent
 
