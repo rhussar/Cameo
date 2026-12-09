@@ -22,8 +22,6 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 
 [![The Studio thumbnail workflow in a tilted window with a background-free facecam.](docs/media/studio.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/studio.mp4)
 
-[Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
-
 **Example Two**
 
 [![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4)
@@ -34,15 +32,15 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 
 ## Features
 
-- Record a window, your whole screen, or just part of it.
-- Pick a background. Use a wallpaper, solid color, a blurred screen, or your own image.
-- Put your facecam where you want it, in a glass tile or as a cutout.
-- Zoom in, draw a quick trail, or highlight something while you record.
-- Save an MP4 in landscape, square, or portrait.
+Record a window, your whole screen, or just part of it.<br>
+Pick a background. Use a wallpaper, solid color, a blurred screen, or your own image.<br>
+Put your facecam where you want it, in a glass tile or as a cutout.<br>
+Zoom in, draw a quick trail, or highlight something while you record.<br>
+Save an MP4 in landscape, square, or portrait.
 
 ### Cameo vs. other screen recorders
 
-| Feature | Cameo | Screen Studio | macOS Screenshot |
+| Feature | Cameo (this project) | Screen Studio | macOS Screenshot |
 | :--- | :---: | :---: | :---: |
 | Price | **Free** | [\$29/month or \$108/year](https://screen.studio/pricing) | Free with macOS |
 | Record all or part of the screen | ✅ | ✅ | ✅ |
@@ -56,21 +54,6 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 | Export MP4 | ✅ | ✅ | ❌ |
 | Edit clips on a multi-clip timeline | ❌ | ✅ | ❌ |
 
-## Build from source (for you devs)
-
-You’ll need **macOS 15 or later** and Apple’s **Swift 6 or later** toolchain. Install Xcode 16 or later or its Command Line Tools, then check with `swift --version`.
-
-Open Terminal and run:
-
-```bash
-git clone https://github.com/rhussar/Cameo.git
-cd Cameo
-./scripts/build-app.sh
-open "$HOME/Applications/Cameo.app"
-```
-
-The script installs or updates Cameo in your user Applications folder.
-
 ## Copy a prompt for your coding agent
 
 ```text
@@ -82,3 +65,16 @@ Show me how to record one window with a background and find
 the exported MP4. Use the source build instructions if I ask
 to work on the code.
 ```
+
+## Build from source
+
+Requires **macOS 15 or later** and **Swift 6 or later**, available with Xcode 16+ or its Command Line Tools.
+
+```bash
+git clone https://github.com/rhussar/Cameo.git
+cd Cameo
+./scripts/build-app.sh
+open "$HOME/Applications/Cameo.app"
+```
+
+This installs or updates Cameo in `~/Applications`.
