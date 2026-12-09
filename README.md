@@ -2,7 +2,7 @@
 
 Record any window or display on your Mac with facecam and beautiful backgrounds. Zoom or highlight what matters, then export an MP4 right on your Mac.
 
-![Cameo’s recording setup with a facecam preview, scene controls, and a Start Recording button.](docs/media/cameo-setup.webp)
+![Cameo’s setup window showing a live desktop preview, facecam, and recording controls.](docs/media/cameo-live-setup.webp)
 
 ## Get started
 
