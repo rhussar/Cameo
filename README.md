@@ -14,19 +14,17 @@ Open the download, drag **Cameo** into **Applications**, and launch it. Pick a w
 
 [Release notes](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
 
-## Recorded examples using Cameo
+## Recordings using Cameo
 
-**Studio**  [Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
+**Example One**  [Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
 
 [![The Studio thumbnail workflow in a tilted window with a background-free facecam.](docs/media/studio.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/studio.mp4)
 
-
-
-**Quick Add Calendar** 
+**Example Two**
 
 [![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4)
 
-**The Yale Table** 
+**Example Three**
 
 [![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4)
 
