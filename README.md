@@ -16,10 +16,13 @@ Short, silent clips from my recordings. Select any clip to open the MP4.
 
 [Watch the full Studio walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
 
-| Quick Add Calendar | The Yale Table |
-| :--- | :--- |
-| [![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4) | [![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4) |
-| Warm dune backdrop · Browser capture | Purple sunset backdrop · Display capture |
+**Quick Add Calendar** · Warm dune backdrop and browser capture.
+
+[![A browser window and portrait facecam against a warm dune backdrop.](docs/media/quick-add-calendar.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/quick-add-calendar.mp4)
+
+**The Yale Table** · Purple sunset backdrop and display capture.
+
+[![A desktop walkthrough with a portrait facecam against a purple sunset backdrop.](docs/media/yale-table.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/yale-table.mp4)
 
 ## Make it yours
 
