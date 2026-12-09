@@ -6,6 +6,9 @@ Run the source build and CLI commands from the repository root.
 
 See [Get started](../README.md#get-started) to install Cameo or build it from source.
 
+Allow screen recording when macOS asks. Enable camera and microphone access if you want to use
+them. If you close the setup window, reopen it from the Cameo icon in the menu bar.
+
 Everything sits in one row under the
 preview: what to record, crop, video size, camera and mic (click to turn each off; the arrow picks which one), then
 **You**, **Scene** and **Shortcuts**, each a small panel. Drag yourself in the preview to wherever you

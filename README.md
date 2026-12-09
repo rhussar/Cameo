@@ -8,17 +8,21 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 
 [![Download for Mac](docs/media/get-started.svg)](https://github.com/rhussar/Cameo/releases/latest/download/Cameo.dmg)
 
-macOS 15 or later, Apple silicon or Intel.
+*macOS 15 or later · Apple silicon and Intel*
 
-Open the download, drag **Cameo** into **Applications**, and launch it. Pick a window and a scene, then click **Start Recording**. Allow screen, camera, or microphone access when macOS asks. After you stop, choose **Play** or **Show in Finder** to open your MP4. If you close the setup window, reopen Cameo from the menu bar.
+1. **Install.** Open the download and drag **Cameo** into **Applications**.
+2. **Record.** Open Cameo, pick what you want to capture, and hit **Start Recording**.
+3. **Save.** Hit **Stop**, then choose **Play** or **Show in Finder** to get your MP4.
 
 [Release notes](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
 
 ## Recordings using Cameo
 
-**Example One**  [Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
+**Example One**
 
 [![The Studio thumbnail workflow in a tilted window with a background-free facecam.](docs/media/studio.webp)](https://github.com/rhussar/Cameo/raw/refs/heads/main/docs/media/studio.mp4)
+
+[Watch the full walkthrough on X](https://x.com/RonanHussar/status/2111185487155061084)
 
 **Example Two**
 
@@ -30,28 +34,27 @@ Open the download, drag **Cameo** into **Applications**, and launch it. Pick a w
 
 ## Features
 
-- **Capture what matters.** Record a window, a whole display, or a cropped area. Pick your camera and mic independently.
-- **Set the scene.** Preview a flat screen, floating card, or tilted layout over a wallpaper, solid color, blurred screen, or your own image.
-- **Place your facecam.** Move and resize a background-free cutout or a glass camera tile.
-- **Guide viewers as you record.** Zoom toward the pointer with <kbd>⌃⌥Z</kbd>, hold <kbd>⌃⌥D</kbd> to draw a fading trail, or press <kbd>⌃⌥H</kbd> to highlight a control.
-- **Save a ready-to-share MP4.** Choose landscape, square, or portrait before recording. Cameo saves the video on your Mac when you stop.
+- Record a window, your whole screen, or just part of it.
+- Pick a background. Use a wallpaper, solid color, a blurred screen, or your own image.
+- Put your facecam where you want it, in a glass tile or as a cutout.
+- Zoom in, draw a quick trail, or highlight something while you record.
+- Save an MP4 in landscape, square, or portrait.
 
-### Cameo vs. other Mac screen recorders
+### Cameo vs. other screen recorders
 
 | Feature | Cameo | Screen Studio | macOS Screenshot |
 | :--- | :---: | :---: | :---: |
-| Record all or part of the screen | ✓ | ✓ | ✓ |
-| Record microphone audio | ✓ | ✓ | ✓ |
-| Put a facecam over the screen | ✓ | ✓ | × |
-| Remove the facecam background | ✓ | ✓ | × |
-| Add a backdrop behind the screen | ✓ | ✓ | × |
-| Zoom into the recording | ✓ | ✓ | × |
-| Draw a fading cursor trail live | ✓ | × | × |
-| Pick square or portrait presets | ✓ | ✓ | × |
-| Export MP4 | ✓ | ✓ | × |
-| Edit clips on a multi-clip timeline | × | ✓ | × |
-
-✓ Built in · × Outside the app’s documented workflow. macOS Screenshot saves recordings as MOV.
+| Price | **Free** | [\$29/month or \$108/year](https://screen.studio/pricing) | Free with macOS |
+| Record all or part of the screen | ✅ | ✅ | ✅ |
+| Record microphone audio | ✅ | ✅ | ✅ |
+| Put a facecam over the screen | ✅ | ✅ | ❌ |
+| Remove the facecam background | ✅ | ✅ | ❌ |
+| Add a backdrop behind the screen | ✅ | ✅ | ❌ |
+| Zoom into the recording | ✅ | ✅ | ❌ |
+| Draw a fading cursor trail live | ✅ | ❌ | ❌ |
+| Pick square or portrait presets | ✅ | ✅ | ❌ |
+| Export MP4 | ✅ | ✅ | ❌ |
+| Edit clips on a multi-clip timeline | ❌ | ✅ | ❌ |
 
 [Cameo usage guide](docs/usage.md) · [Screen Studio guide](https://screen.studio/guide/new-recording) · [Screen Studio 4 features](https://screen.studio/4) · [Apple’s Screenshot guide](https://support.apple.com/en-us/102618)
 
