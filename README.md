@@ -14,7 +14,7 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 2. **Record.** Open Cameo, pick what you want to capture, and hit **Start Recording**.
 3. **Save.** Hit **Stop**, then choose **Play** or **Show in Finder** to get your MP4.
 
-[Release notes](https://github.com/rhussar/Cameo/releases/latest) · [Usage guide](docs/usage.md)
+[Release notes](https://github.com/rhussar/Cameo/releases/latest)
 
 ## Recordings using Cameo
 
@@ -55,8 +55,6 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 | Pick square or portrait presets | ✅ | ✅ | ❌ |
 | Export MP4 | ✅ | ✅ | ❌ |
 | Edit clips on a multi-clip timeline | ❌ | ✅ | ❌ |
-
-[Cameo usage guide](docs/usage.md) · [Screen Studio guide](https://screen.studio/guide/new-recording) · [Screen Studio 4 features](https://screen.studio/4) · [Apple’s Screenshot guide](https://support.apple.com/en-us/102618)
 
 ## Build from source (for you devs)
 
