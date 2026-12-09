@@ -6,7 +6,9 @@ Record any window or display on your Mac with facecam and beautiful backgrounds.
 
 ## Get started
 
-**[Download Cameo for Mac](https://github.com/rhussar/Cameo/releases/latest/download/Cameo.dmg)** · macOS 15 or later, Apple silicon or Intel.
+[![Download for Mac](docs/media/get-started.svg)](https://github.com/rhussar/Cameo/releases/latest/download/Cameo.dmg)
+
+macOS 15 or later, Apple silicon or Intel.
 
 Open the download, drag **Cameo** into **Applications**, and launch it. Pick a window and a scene, then click **Start Recording**. Allow screen, camera, or microphone access when macOS asks. After you stop, choose **Play** or **Show in Finder** to open your MP4. If you close the setup window, reopen Cameo from the menu bar.
 
@@ -53,7 +55,8 @@ The script installs Cameo in your user Applications folder and replaces any exis
 
 ## Use a coding agent
 
-Copy this into a coding agent with access to Terminal on your Mac.
+<details>
+<summary><strong>Show the setup prompt</strong></summary>
 
 ```text
 Help me install Cameo from https://github.com/rhussar/Cameo on this Mac.
@@ -62,3 +65,5 @@ Ask before replacing any existing Cameo app. Let me handle macOS permission prom
 Show me how to record one window with a background and find the exported MP4.
 Use the source build instructions if I ask to work on the code.
 ```
+
+</details>
