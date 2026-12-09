@@ -1,14 +1,12 @@
 # Cameo usage reference
 
-Run the build and CLI commands from the repository root.
+Run the source build and CLI commands from the repository root.
 
-## App (easiest)
+## Mac app
 
-```bash
-scripts/build-app.sh
-```
+See [Get started](../README.md#get-started) to install Cameo or build it from source.
 
-This installs `~/Applications/Cameo.app` (the app was called DemoRec before; the CLI is still `demorec`). Everything sits in one row under the
+Everything sits in one row under the
 preview: what to record, crop, video size, camera and mic (click to turn each off; the arrow picks which one), then
 **You**, **Scene** and **Shortcuts**, each a small panel. Drag yourself in the preview to wherever you
 want to appear (you line up flush with an edge or the middle when you get within a few points of it), drag the slider to set your size, and hit **Start Recording**. After a
@@ -171,3 +169,9 @@ Sources/DemoRecKit/             shared recording + compositing code
 The recorders emit `CMSampleBuffer`s and the compositor takes `CIImage`s, so a live
 compositing menu-bar app (phase 2) can feed the same `PersonMasker` + `Compositor` per
 frame into a single writer instead of two files.
+
+## Building a GitHub release
+
+With Xcode installed, set `CAMEO_SIGNING_IDENTITY` to your Developer ID Application identity and `CAMEO_NOTARY_PROFILE` to your `notarytool` Keychain profile. Run `./scripts/package-mac.sh` from the repository root. It builds for Apple silicon and Intel, signs the bundle and disk image, and staples Apple’s notarization ticket.
+
+Tag the commit for the app version in `Sources/DemoRecApp/Info.plist` and publish `dist/Cameo.dmg` and `dist/SHA256SUMS.txt` to GitHub Releases. Keep the asset name `Cameo.dmg` so the README download link continues to work.
