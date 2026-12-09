@@ -4,7 +4,7 @@
 
 Capture any window or display. Pick a scene, place your camera, and use zoom, cursor trails, or highlights to guide people through what’s on screen. Cameo records and exports to MP4 locally.
 
-[Get started](#get-started)
+[Download for Mac](https://github.com/rhussar/Cameo/releases/latest/download/Cameo.dmg) · [Get started](#get-started)
 
 ![Cameo’s setup window with a recording preview, facecam, scene controls, and the Start Recording button.](docs/media/cameo-setup.webp)
 
@@ -34,11 +34,17 @@ Short, silent clips from my recordings. Select any clip to open the MP4.
 
 ## Get started
 
-### Try it
+### Install on Mac
 
-[Watch the recordings above](#recorded-in-cameo) on any device. To record with Cameo, build the Mac app yourself or copy the prompt below into a coding agent.
+**Requires macOS 15 or later.** The same download works on Apple silicon and Intel Macs.
 
-### Run locally
+1. [Download Cameo.dmg](https://github.com/rhussar/Cameo/releases/latest/download/Cameo.dmg) and open it.
+2. Drag **Cameo** into **Applications**, then open it from Applications. If the setup window is closed, use the Cameo icon in your menu bar.
+3. Pick a window or display and choose a scene. When macOS asks, allow screen recording and give Cameo access to your camera or microphone if you want to use them. Click **Start Recording**. When you stop, choose **Play** or **Show in Finder** to open the MP4.
+
+[Release notes and checksums](https://github.com/rhussar/Cameo/releases/latest)
+
+### Build from source
 
 You’ll need **macOS 15 or later** and Apple’s **Swift 6 or later** toolchain. Install Xcode 16 or later or its Command Line Tools, then check with `swift --version`.
 
@@ -51,18 +57,18 @@ cd Cameo
 open "$HOME/Applications/Cameo.app"
 ```
 
-The script installs Cameo in your user Applications folder and replaces any existing Cameo or DemoRec app there. In Cameo, pick a window or display and a scene, then click **Start Recording**. macOS asks for access to screen recording, camera, and microphone as needed. Stop from the floating control, then choose **Play** or **Show in Finder** for the MP4.
+The script installs Cameo in your user Applications folder and replaces any existing Cameo or DemoRec app there.
 
 ### Use a coding agent
 
 Copy this into a coding agent with access to Terminal on your Mac.
 
 ```text
-Set up Cameo from https://github.com/rhussar/Cameo on this Mac.
-Check that I have macOS 15+ and Swift 6+, then clone the repo and use its build script.
-Ask before replacing an existing Cameo or DemoRec app.
-Open Cameo and walk me through recording one window, choosing a background, and finding the exported MP4.
-Let me handle macOS permission prompts.
+Help me install Cameo from https://github.com/rhussar/Cameo on this Mac.
+Check for macOS 15+ and start with the latest Cameo.dmg from GitHub Releases.
+Ask before replacing any existing Cameo app. Let me handle macOS permission prompts.
+Show me how to record one window with a background and find the exported MP4.
+Use the source build instructions if I ask to work on the code.
 ```
 
 [See the usage guide](docs/usage.md) for shortcuts, recording options, and the `demorec` CLI.
